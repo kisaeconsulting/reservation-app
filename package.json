@@ -1,16 +1,14 @@
-import React from "react";
-
-type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
-  variant?: "default" | "outline" | "ghost";
-};
-
-export function Button({ className = "", variant = "default", ...props }: ButtonProps) {
-  const base = "inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-40";
-  const styles = {
-    default: "bg-slate-900 text-white hover:bg-slate-700",
-    outline: "border border-slate-200 bg-white text-slate-900 hover:bg-slate-100",
-    ghost: "text-slate-600 hover:bg-slate-100",
-  };
-
-  return <button className={`${base} ${styles[variant]} ${className}`} {...props} />;
+{
+  "name": "internal-reservation-app",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
 }
